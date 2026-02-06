@@ -1,0 +1,35 @@
+body{
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #9face6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.login-box{
+  background:#fff;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+  width:320px;
+  text-align:center;
+}
+input{
+  width:90%;
+  padding:10px;
+  margin:10px 0;
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+button{
+  width:95%;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  background:#74ebd5;
+  cursor:pointer;
+  font-size:16px;
+}
+button:hover{
+  background:#5bc0be;
+}
